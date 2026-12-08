@@ -120,7 +120,7 @@ flowchart LR
 | **[kotodama](https://github.com/21StarkCom/kotodama)** | `Go` | The multi-user meeting-recording and transcription service — audio in from uploads, Drive, Zoom, Meet and a recorder bot; named speakers, summaries and action items out; Go and Next.js on GKE. |
 | **[stark-slack-indexer](https://github.com/21StarkCom/stark-slack-indexer)** | `Go` | The Slack corpus search backend — Cloud Run jobs index exports into BigQuery for hybrid search, and a local MCP server and the slackctl CLI query it, with an agentic ask. |
 | **[stark-showcase](https://github.com/21StarkCom/stark-showcase)** | `Go` | The HTML page hosting and gallery service — upload, validate, index and serve pages behind sign-in, with revocable share links and an MCP server that publishes from Claude. |
-| **[folkvang](https://github.com/21StarkCom/folkvang)** ✏️ | `Go` | HTML page hosting and gallery with a draupnir UI; started from the stark-showcase history. |
+| **[folkvang](https://github.com/21StarkCom/folkvang)** ✏️ | `Go` | HTML page hosting and gallery with a UI built on the design system; started from the stark-showcase history. |
 | **[assay](https://github.com/21StarkCom/assay)** ✏️ | `Go` | The daily verified-trend newsletter for AI — a GKE pipeline scores each candidate against a rubric and keeps only what clears the bar; its reader site is not built yet. |
 | **[meridian](https://github.com/21StarkCom/meridian)** | `Go` | The GCP FinOps service and its GKE platform — a Go service that tracks GCP cost, BigQuery usage and resource inventory; the original engineering-ops console is decommissioned. |
 | **[feedback-collector](https://github.com/21StarkCom/feedback-collector)** | `HTML` | A full-stack feedback collector — a Go API and a React page behind IAP sign-in, with Slack notices sent from the server; a demo, not production. |
@@ -132,7 +132,7 @@ flowchart LR
 
 | Repo | Lang | What it is |
 | :-- | :-- | :-- |
-| **[draupnir](https://github.com/21StarkCom/draupnir)** | `TypeScript` | The fleet's shared design system — tokens, themes, house UI, the statement-fx effects engine and icon, logo and font corpora, published as restricted npm packages. |
+| **[design-system](https://github.com/21StarkCom/design-system)** | `TypeScript` | The fleet's shared design system — tokens, themes, house UI, the statement-fx effects engine and icon, logo and font corpora, published as restricted npm packages. |
 | **[floorplan](https://github.com/21StarkCom/floorplan)** | `HTML` | The fleet's fork of LikeC4 — C4 architecture models and diagrams as code, which the floorplan design loop checks, renders and shows in its studio. |
 | **[stark-tui](https://github.com/21StarkCom/stark-tui)** 🤝 | `Go` | The fleet's terminal-UI code — a zero-dependency toolkit written twice (Go and TypeScript) for colors, spinners and prompts, plus a Charm-based library for interactive TUIs. |
 | **[lumiere](https://github.com/21StarkCom/lumiere)** | `Go` | The Go toolkit for visual media — image generation and editing and short video, as CLIs behind one lumiere dispatcher plus a library; released through the tap. |
