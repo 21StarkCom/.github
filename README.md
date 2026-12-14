@@ -49,14 +49,12 @@ name: secret-scan
 
 on:
   pull_request:
-  push:
-    branches: [main]
   merge_group:
 
 permissions:
   contents: read
 
-# Callers own concurrency. Cancel PR runs only, never a push run.
+# Callers own concurrency. Cancel PR runs only, never a merge_group run.
 concurrency:
   group: secret-scan-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -71,6 +69,9 @@ jobs:
   half and the called half. A ruleset that requires the scan has to name that literal
   string, so renaming either half breaks it.
 - **Pin a full commit SHA**, never a tag or a branch.
+- **No push run by default.** The fleet template has no `push:` trigger (21stark's
+  `scan_on_push = false`), so a commit that reaches `main` without a green PR scan is not
+  scanned. The reusable workflow still accepts a `push` event from a caller that adds one.
 - **Callers own concurrency.** The reusable workflow declares no `concurrency` group,
   because a group declared there would apply to every caller at once. Never cancel a push
   run: each push scans its own commit range, and a cancelled one leaves those commits
@@ -205,7 +206,7 @@ env -u GITHUB_TOKEN -u GH_TOKEN lychee profile fleet   # the anonymous link chec
 
 | Workflow | Check | Runs on | What it does |
 | :-- | :-- | :-- | :-- |
-| `secret-scan-self.yml` | `secret-scan / secret-scan` | PRs; push to `main`; merge queue | Scans this repo's incoming commits with the reusable workflow from the same tree. |
+| `secret-scan-self.yml` | `secret-scan / secret-scan` | PRs; merge queue | Scans this repo's incoming commits with the reusable workflow from the same tree. |
 
 **No check is required.** The repo has no ruleset on `main`, so read every check here as
 advisory. A red check never blocks a merge, and it still means something is wrong.
