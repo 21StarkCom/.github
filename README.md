@@ -208,8 +208,9 @@ env -u GITHUB_TOKEN -u GH_TOKEN lychee profile fleet   # the anonymous link chec
 | :-- | :-- | :-- | :-- |
 | `secret-scan-self.yml` | `secret-scan / secret-scan` | PRs; merge queue | Scans this repo's incoming commits with the reusable workflow from the same tree. |
 
-**No check is required.** The repo has no ruleset on `main`, so read every check here as
-advisory. A red check never blocks a merge, and it still means something is wrong.
+**No check is required.** Two rulesets guard `main`: "main: PR only" (changes land by PR,
+with no force push and no deletion) and "main: admin merges only". Neither requires a status
+check, so read every check here as advisory. A red check never blocks a merge, and it still means something is wrong.
 
 ## Where it sits in the fleet
 
