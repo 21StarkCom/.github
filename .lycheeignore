@@ -38,7 +38,7 @@
 # and the row then names a repo the org does not have; drop the row and its
 # entry together. Only the anonymous probe is blind to it.
 
-# ── PRIVATE (79) — invisible to everyone outside the org.
+# ── PRIVATE (78) — invisible to everyone outside the org.
 ^https://github\.com/21StarkCom/21stark$
 ^https://github\.com/21StarkCom/agent-native-gcp$
 ^https://github\.com/21StarkCom/agent-seats$
@@ -64,7 +64,6 @@
 ^https://github\.com/21StarkCom/heimdall$
 ^https://github\.com/21StarkCom/hermod$
 ^https://github\.com/21StarkCom/homebrew-tap$
-^https://github\.com/21StarkCom/house$
 ^https://github\.com/21StarkCom/hygiea$
 ^https://github\.com/21StarkCom/idavoll$
 ^https://github\.com/21StarkCom/idun$
