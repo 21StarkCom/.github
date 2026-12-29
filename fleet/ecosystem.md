@@ -12,7 +12,7 @@ Many carry Norse names. Almost everything cross-cuts via **[bifrost](https://git
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
-**55 repos** · [← the fleet](https://github.com/21StarkCom/.github/blob/main/profile/README.md#the-fleet) · [the saga](saga.md) · [not in the fleet](exclusions.md)
+**54 repos** · [← the fleet](https://github.com/21StarkCom/.github/blob/main/profile/README.md#the-fleet) · [the saga](saga.md) · [not in the fleet](exclusions.md)
 
 <sub>⭐ public · 🔒 internal · everything else private · 🤝 shared building block · ✏️ WIP</sub>
 
@@ -159,7 +159,6 @@ flowchart LR
 | **[21stark-site](https://github.com/21StarkCom/21stark-site)** ⭐ | `MDX` | The fleet's public website — an Astro Starlight site on GitHub Pages for product policies and guides, starting with the privacy policies of the Huginn extensions. |
 | **[stark-personal](https://github.com/21StarkCom/stark-personal)** | `TypeScript` | Aryeh's personal site and blog — the code behind 21stark.com: a dynamic Next.js app on Cloud Run, content in Firestore, edited live in an admin backoffice. |
 | **[stark-invoices-collector](https://github.com/21StarkCom/stark-invoices-collector)** | `JavaScript` | Playwright receipt connectors — find card charges with no receipt, fetch each one from the vendor's billing page and mail it to the card that paid; no server, no stored credential. |
-| **[house](https://github.com/21StarkCom/house)** | `Python` | A veterinary treatment study — agents turn a vet's voice notes and images into case records and draft treatment protocols for her review; the case data lives in a vault of its own. |
 
 ---
 
